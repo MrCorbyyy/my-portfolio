@@ -98,7 +98,7 @@ export default function About() {
             {/* User Description */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', marginBottom: '24px' }}>
               <p style={{ color: '#475569', lineHeight: '1.75', fontSize: '15px' }}>
-                Hello! I'm <strong style={{ color: '#0F172A' }}>Richard Obeng</strong>, a passionate Frontend Developer with 3+ years of experience turning complex designs into clean, performant, and accessible web applications.
+                Hello! I'm <strong style={{ color: '#0F172A' }}>Richard Obeng</strong>, a passionate Frontend Developer with 1+ year of experience turning complex designs into clean, performant, and accessible web applications.
               </p>
               <p style={{ color: '#475569', lineHeight: '1.75', fontSize: '15px' }}>
                 I specialize in <strong style={{ color: '#009BD4' }}>React</strong>,{' '}
@@ -128,23 +128,23 @@ export default function About() {
             >
               <div>
                 <div style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: '800', color: '#0F172A', lineHeight: '1' }}>
-                  9+
+                  11+
                 </div>
                 <div style={{ fontSize: '13px', color: '#64748B', fontWeight: '500', marginTop: '6px' }}>
-                  Project Completed
+                  Projects Completed
+                </div>
+              </div>
+              <div>
+                <div style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: '800', color: '#0F172A', lineHeight: '1' }}>
+                  1+
+                </div>
+                <div style={{ fontSize: '13px', color: '#64748B', fontWeight: '500', marginTop: '6px' }}>
+                  Year Experience
                 </div>
               </div>
               <div>
                 <div style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: '800', color: '#0F172A', lineHeight: '1' }}>
                   3+
-                </div>
-                <div style={{ fontSize: '13px', color: '#64748B', fontWeight: '500', marginTop: '6px' }}>
-                  Years Experience
-                </div>
-              </div>
-              <div>
-                <div style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: '800', color: '#0F172A', lineHeight: '1' }}>
-                  4+
                 </div>
                 <div style={{ fontSize: '13px', color: '#64748B', fontWeight: '500', marginTop: '6px' }}>
                   Industry Clients
