@@ -154,10 +154,8 @@ export default function About() {
 
             <a
               id="about-download-cv"
-              href="/Richard_Obeng_Resume.pdf"
-              download="Richard_Obeng_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/Obeng_Richard_Bamfo_CV.pdf"
+              download="Obeng_Richard_Bamfo_CV.pdf"
               className="btn-primary"
               style={{
                 borderRadius: '999px',

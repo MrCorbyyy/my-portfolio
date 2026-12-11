@@ -131,7 +131,7 @@ export default function Hero() {
                 boxShadow: '0 2px 6px rgba(37, 99, 235, 0.25)',
               }}
             />
-            Welcome to my site
+            Welcome to my siteF
           </motion.p>
 
           {/* Main headline: Frontend in #00C2FF, Developer. in #FF8A3D on White background */}
@@ -204,7 +204,7 @@ export default function Hero() {
           >
             <a
               id="hero-hire-btn"
-              href="mailto:corby12rich@gmail.com"
+              href="mailto:bamforichard892@gmail.com"
               className="btn-primary"
               aria-label="Hire me"
             >

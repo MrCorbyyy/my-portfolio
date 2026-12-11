@@ -40,14 +40,14 @@ const socialLinks = [
   {
     id: 'social-email',
     icon: <FiMail size={20} />,
-    href: 'mailto:corby12rich@gmail.com',
+    href: 'mailto:bamforichard892@gmail.com',
     label: 'Email',
     color: '#FF8A3D',
   },
 ];
 
 const contactInfo = [
-  { icon: <FiMapPin size={18} />, label: 'Location', value: 'Accra, Ghana' },
+  { icon: <FiMapPin size={18} />, label: 'Location', value: 'Accra, Ghana' }, 
   { icon: <FiMail size={18} />, label: 'Email', value: 'corby12rich@gmail.com' },
   { icon: <FiPhone size={18} />, label: 'Phone', value: '+233 050 982 9682' },
 ];
@@ -76,7 +76,7 @@ export default function Contact() {
       if (sendVia === 'email') {
         const subject = encodeURIComponent(`Message from ${name}`);
         const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-        window.open(`mailto:corby12rich@gmail.com?subject=${subject}&body=${body}`, '_blank');
+        window.open(`mailto:bamforichard892@gmail.com?subject=${subject}&body=${body}`, '_blank');
       } else {
         const text = encodeURIComponent(
           `Hi Richard! I'm ${name} (${email}).\n\n${message}`
