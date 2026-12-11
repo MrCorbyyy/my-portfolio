@@ -48,7 +48,7 @@ const socialLinks = [
 
 const contactInfo = [
   { icon: <FiMapPin size={18} />, label: 'Location', value: 'Accra, Ghana' }, 
-  { icon: <FiMail size={18} />, label: 'Email', value: 'corby12rich@gmail.com' },
+  { icon: <FiMail size={18} />, label: 'Email', value: 'bamforichard892@gmail.com' },
   { icon: <FiPhone size={18} />, label: 'Phone', value: '+233 050 982 9682' },
 ];
 

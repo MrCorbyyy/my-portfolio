@@ -4,7 +4,7 @@ const socialLinks = [
   { id: 'footer-github', icon: <FiGithub size={18} />, href: 'https://github.com/MrCorbyyy', label: 'GitHub' },
   { id: 'footer-linkedin', icon: <FiLinkedin size={18} />, href: 'https://linkedin.com', label: 'LinkedIn' },
   { id: 'footer-twitter', icon: <FiTwitter size={18} />, href: 'https://twitter.com', label: 'Twitter' },
-  { id: 'footer-email', icon: <FiMail size={18} />, href: 'mailto:richard@example.com', label: 'Email' },
+  { id: 'footer-email', icon: <FiMail size={18} />, href: 'mailto:bamforichard892@gmail.com', label: 'Email' },
 ];
 
 export default function Footer() {
