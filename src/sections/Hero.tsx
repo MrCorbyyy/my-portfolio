@@ -131,7 +131,7 @@ export default function Hero() {
                 boxShadow: '0 2px 6px rgba(37, 99, 235, 0.25)',
               }}
             />
-            Welcome to my siteF
+            Welcome to my site
           </motion.p>
 
           {/* Main headline: Frontend in #00C2FF, Developer. in #FF8A3D on White background */}
